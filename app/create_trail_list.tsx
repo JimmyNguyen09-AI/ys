@@ -136,7 +136,7 @@ export default function CreateTrailListScreen() {
         </TouchableOpacity>
         <TouchableOpacity
           style={styles.nextButton}
-          onPress={() => console.log("Next", { selectedPackage, startingPoint, waypoints, endPoint })}
+          onPress={() => router.push("/create_trail")}
         >
           <Text style={styles.nextText}>Next</Text>
         </TouchableOpacity>
